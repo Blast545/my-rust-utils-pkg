@@ -1,0 +1,4 @@
+[package]
+name = "my-rust-utils-pkg"
+version = "1.0.0"
+publish = false
